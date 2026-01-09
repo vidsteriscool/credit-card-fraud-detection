@@ -1,2 +1,2 @@
-# credit-card-fraud-detection
-Mini Project in CDSDS 110
+# Credit Card Fraud Detection
+*Mini Project in CDSDS 110*
